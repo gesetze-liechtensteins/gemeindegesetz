@@ -1,0 +1,1 @@
+## b) · Ermittlung des Wahlergebnisses
