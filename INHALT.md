@@ -60,7 +60,7 @@
 - [Art. 43 · Überprüfung von Initiativen und Referenden](art-043.md)
 - [3. · Wahl](weitere/IV.-Hauptstück-Abschnitt-B-Unterabschnitt-3.md)
 - [Art. 44 · Anordnung](art-044.md)
-- [Art. 45 · Amtsdauer](art-045.md)
+- [Art. 45 · Amtsdauer und -antritt](art-045.md)
 - [Art. 46 · Ersatzwahl](art-046.md)
 - [Art. 47 · Ausschluss](art-047.md)
 - [4. · Verhandlungen](weitere/IV.-Hauptstück-Abschnitt-B-Unterabschnitt-4.md)
@@ -178,3 +178,4 @@
 - [Art. 126 · Wahl der Geschäftsprüfungskommission](art-126.md)
 - [Art. 127 · Inkrafttreten](art-127.md)
 - [Schlussformel](weitere/Schlussformel.md)
+- [Gesetz vom 19. September 2012 über die Abänderung des Gemeindegesetzes](weitere/Übergangsbestimmungen-LGBl.-2012-Nr.-356.md)
