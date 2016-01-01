@@ -1,1 +1,0 @@
-## G. · Verwaltung der Finanzen
