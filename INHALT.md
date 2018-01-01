@@ -83,7 +83,7 @@
 - [Art. 60 · Kommissionen](art-060.md)
 - [F. · Gemeindebedienstete](weitere/IV.-Hauptstück-Abschnitt-F.md)
 - [1. · Allgemeines](weitere/IV.-Hauptstück-Abschnitt-F-Unterabschnitt-1.md)
-- [Art. 61 · Dienstverhältnisse](art-061.md)
+- [Art. 61 · Dienstverhältnisse; Benachteiligungsverbot; Mitwirkungsrechte](art-061.md)
 - [Art. 62 · Dienst- und Besoldungsreglement](art-062.md)
 - [Art. 63 · Disziplinargewalt](art-063.md)
 - [Art. 64 · Disziplinarmassnahmen](art-064.md)
