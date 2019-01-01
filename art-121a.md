@@ -1,6 +1,6 @@
-## Art. 121a · Datenbearbeitung
+## Art. 121a · Verarbeitung personenbezogener Daten
 
-1) Die zuständigen Gemeindebehörden, insbesondere die Einwohnerkontrollen, sind befugt, die Personendaten, einschliesslich Persönlichkeitsprofile, zu bearbeiten, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen.
+1) Die zuständigen Gemeindebehörden, insbesondere die Einwohnerkontrollen, dürfen personenbezogene Daten, einschliesslich besonderer Kategorien personenbezogener Daten, verarbeiten oder verarbeiten lassen, soweit dies zur Erfüllung ihrer Aufgaben nach diesem Gesetz erforderlich ist.
 
 2) Die Gemeinden können zur Erfüllung ihrer gesetzlichen Aufgaben Informationssysteme führen.
 

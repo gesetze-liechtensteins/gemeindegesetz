@@ -1,7 +1,7 @@
-## Art. 121b · Datenbearbeitung und Datenbekanntgabe durch die Gemeindepolizei
+## Art. 121b · Verarbeitung und Übermittlung personenbezogener Daten durch die Gemeindepolizei
 
-1) Die Gemeindepolizei kann Personendaten, einschliesslich besonders schützenswerter Personendaten, insbesondere über administrative oder strafrechtliche Verfolgungen und Sanktionen, und Persönlichkeitsprofile, von Personen bearbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
+1) Die Gemeindepolizei darf personenbezogene Daten, einschliesslich besonderer Kategorien personenbezogener Daten sowie personenbezogener Daten über strafrechtliche Verurteilungen und Straftaten, verarbeiten oder verarbeiten lassen, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
 
-2) Die Gemeindepolizei kann Personendaten nach Abs. 1 Behörden oder Gerichten bekannt geben, sofern dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist. Im Übrigen richtet sich die Datenbekanntgabe nach Art. 23 des Datenschutzgesetzes.
+2) Die Gemeindepolizei darf die Daten nach Abs. 1 Behörden oder Gerichten übermitteln, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist. Im Übrigen ist die Datenschutzgesetzgebung zu beachten.
 
-3) Die Gemeindepolizei und die Landespolizei können Personendaten nach Abs. 1 untereinander austauschen, sofern dies zur Erfüllung der jeweiligen gesetzlichen Aufgaben erforderlich ist.
+3) Die Gemeindepolizei und die Landespolizei dürfen die Daten nach Abs. 1 untereinander austauschen, soweit dies zur Erfüllung der jeweiligen gesetzlichen Aufgaben erforderlich ist.
